@@ -1,0 +1,37 @@
+{
+  "student": [
+    {
+      "id": 1,
+      "name": "John Doe",
+      "class": "8A"
+    },
+    {
+      "id": 2,
+      "name": "Jane Smith",
+      "class": "8A"
+    }
+  ],
+  "subject": [
+    {
+      "id": 1,
+      "name": "Mathematics"
+    },
+    {
+      "id": 2,
+      "name": "English"
+    }
+  ],
+  "grade": [
+    {
+      "student_id": 1,
+      "subject_id": 1,
+      "score": 85,
+      "max_score": 100
+    }
+  ],
+  "next_id": {
+    "student": 2,
+    "subject": 2,
+    "grade": 1
+  }
+}
